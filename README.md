@@ -92,7 +92,7 @@ delete from public.wishes where name = 'الاسم';
 
 ## 3) النشر (مجانًا)
 
-الموقع منشور على Cloudflare Pages ومربوط بدومين `ayman-gamal.com`.
+الموقع منشور على Cloudflare Pages ومربوط بدومين `wedding.nezam.co`.
 
 ### Cloudflare Workers (المستخدم حاليًا)
 
@@ -109,7 +109,7 @@ delete from public.wishes where name = 'الاسم';
 
 بعد إضافتها اعمل **Retry deployment** أو ارفع commit جديد، لأن القيم لا تدخل الموقع إلا في بناء جديد.
 
-الدومين يُربط من **Settings → Domains & Routes → Add → Custom domain** وتكتب `ayman-gamal.com`. لأن الدومين على Cloudflare أصلاً، سجلات DNS تُضاف تلقائيًا.
+الدومين يُربط من **Settings → Domains & Routes → Add → Custom domain** وتكتب `wedding.nezam.co`. لأن الدومين على Cloudflare أصلاً، سجلات DNS تُضاف تلقائيًا.
 
 للنشر اليدوي من الجهاز (يحتاج Node 22 أو أحدث لأن wrangler يطلبه):
 
